@@ -1,6 +1,6 @@
 # Valéria Bastos — Experiências Digitais
 
-Um único repositório, experiências acessadas por URLs independentes, identidade e scripts compartilhados. Sem catálogo ou links internos entre landings.
+Um único repositório, experiências acessadas por URLs independentes, identidade e scripts compartilhados. A raiz `/` funciona como página de links (link da bio) que leva ao WhatsApp e às landings.
 
 ## Estrutura
 - `/treino-e-rotina/` — landing 01, storytelling e interação (ajuste tipográfico V7)
@@ -8,7 +8,7 @@ Um único repositório, experiências acessadas por URLs independentes, identida
 - `/shared/brand.css` — tokens e componentes estilísticos compartilhados
 - `/shared/motion.js` — progressão narrativa, controle de movimento, interação educativa
 - `/assets/` — logos oficiais e fotografias conceituais provisórias
-- `/` — página neutra, sem listagem de experiências
+- `/` — linktree de conversão: CTA principal para o WhatsApp (+55 35 99986-3773, mensagem pré-preenchida), seguido dos links para `/seu-carrinho-suas-escolhas/` e `/treino-e-rotina/`
 
 ## Deploy Cloudflare Workers Builds — obrigatório
 Configurar em **Settings → Builds**: Build command `npm run build`; Deploy command `npx wrangler deploy`; Root directory na raiz do repositório. Sem build, a pasta `dist/` não existe e o Wrangler falha.
