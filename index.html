@@ -46,12 +46,13 @@ img{display:block;max-width:100%;height:auto}
 .hero{position:relative;text-align:center;padding-top:34px}
 .top{justify-content:center}
 .status{border:1px solid #ffffff30;border-radius:99px;padding:8px 13px}
-.emblem{position:relative;width:168px;height:168px;margin:0 auto}
-.emblem .halo{position:absolute;inset:-12px -18px;border-radius:50%;background:var(--sun);transform:rotate(-8deg)}
-.emblem .disc{position:absolute;inset:0;border-radius:50%;background:var(--cream);padding:14px;box-shadow:8px 8px 0 var(--dark);animation:spin 40s linear infinite}
-.emblem .leaf-shape{position:absolute;width:42px;height:84px;background:var(--orange);border-radius:100% 4% 100% 8%;right:-30px;bottom:-6px;transform:rotate(38deg)}
+.portrait{position:relative;width:156px;height:184px;margin:0 auto}
+.portrait .halo{position:absolute;inset:-12px -20px;border-radius:50%;background:var(--sun);transform:rotate(-8deg)}
+.portrait .arch{position:absolute;inset:0;border-radius:50% 50% 18px 18px;overflow:hidden;transform:rotate(-4deg);box-shadow:9px 9px 0 var(--dark);border:4px solid var(--cream);background:var(--cream)}
+.portrait .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.portrait .seal{position:absolute;width:66px;right:-34px;bottom:-12px;background:var(--cream);border-radius:50%;padding:4px;box-shadow:4px 4px 0 #0003;animation:spin 26s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.sticker{position:absolute;left:-70px;top:8px;background:var(--pink);color:var(--dark);font:800 15px/1.02 var(--display);letter-spacing:-.03em;padding:10px 12px 11px;border-radius:18px 18px 18px 4px;transform:rotate(-10deg);box-shadow:4px 4px 0 #0003;text-align:left}
+.sticker{position:absolute;left:-66px;top:14px;background:var(--pink);color:var(--dark);font:800 15px/1.02 var(--display);letter-spacing:-.03em;padding:10px 12px 11px;border-radius:18px 18px 18px 4px;transform:rotate(-10deg);box-shadow:4px 4px 0 #0003;text-align:left}
 .eyebrow{margin:34px 0 0;color:var(--sage)}
 .eyebrow b{color:var(--orange);font-weight:600}
 h1{font:800 clamp(46px,13.2vw,70px)/.86 var(--display);letter-spacing:-.075em;margin:16px 0 18px}
@@ -185,10 +186,10 @@ h1{font-size:clamp(42px,11.6vw,62px);margin:12px 0 14px}
   </header>
 
   <section class="hero" aria-labelledby="titulo">
-    <div class="emblem rise d2">
+    <div class="portrait rise d2">
       <div class="halo" aria-hidden="true"></div>
-      <div class="disc"><img src="/assets/logo-selo.png" alt="Valéria Bastos, nutricionista: nutrição adequada à sua rotina" width="1354" height="1336" fetchpriority="high"></div>
-      <span class="leaf-shape" aria-hidden="true"></span>
+      <div class="arch"><img src="/assets/valeria-retrato.webp" alt="Valéria Bastos, nutricionista, sorrindo" width="600" height="719" fetchpriority="high"></div>
+      <img class="seal" src="/assets/logo-selo.png" alt="" aria-hidden="true" width="1354" height="1336">
       <div class="sticker" aria-hidden="true">oi! bora<br>conversar?</div>
     </div>
 
